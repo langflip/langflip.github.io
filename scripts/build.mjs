@@ -29,6 +29,14 @@ const pageUrl = (lang, page) => (origin ? `${origin}/${pagePath(lang, page)}` : 
 
 rmSync(out, { recursive: true, force: true });
 cpSync(join(src, 'assets'), join(out, 'assets'), { recursive: true });
+const cssPath = join(out, 'assets', 'css', 'site.css');
+const minCss = readFileSync(cssPath, 'utf8')
+  .replace(/\/\*[\s\S]*?\*\//g, '')
+  .replace(/\s+/g, ' ')
+  .replace(/\s*([{}:;,>~])\s*/g, '$1')
+  .replace(/;}/g, '}')
+  .trim();
+writeFileSync(cssPath, minCss);
 // GitHub Pages: skip Jekyll processing; CNAME pins the custom domain when one is configured.
 writeFileSync(join(out, '.nojekyll'), '');
 const host = origin && new URL(origin).host;
@@ -54,21 +62,36 @@ for (const { code, dir = 'ltr' } of site.languages) {
     const ogImage = origin
       ? `${origin}/assets/screenshots/${shotLang}/whatsapp.png`
       : `${relRoot}assets/screenshots/${shotLang}/whatsapp.png`;
-    const jsonLd =
-      isIndex && origin
-        ? `<script type="application/ld+json">${JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'SoftwareApplication',
-            name: 'LangFlip',
-            applicationCategory: 'BrowserApplication',
-            operatingSystem: 'Chrome, Edge, Brave, Firefox',
-            url: canonicalUrl,
-            image: ogImage,
-            description: strings[`${page}.meta.description`] || '',
-            inLanguage: site.languages.map((l) => l.code),
-            offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
-          })}</script>`
-        : '';
+    const faqLd = (prefix, count) => {
+      const mainEntity = [];
+      for (let i = 1; i <= count; i++) {
+        const q = strings[`${prefix}.q${i}`];
+        const a = strings[`${prefix}.a${i}`];
+        if (q && a) mainEntity.push({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } });
+      }
+      return mainEntity.length ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity } : null;
+    };
+    const schemas = [];
+    if (isIndex && origin) {
+      schemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'SoftwareApplication',
+        name: 'LangFlip',
+        applicationCategory: 'BrowserApplication',
+        operatingSystem: 'Chrome, Edge, Brave, Firefox',
+        url: canonicalUrl,
+        image: ogImage,
+        description: strings[`${page}.meta.description`] || '',
+        inLanguage: site.languages.map((l) => l.code),
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }
+      });
+      const faq = faqLd('faq', 7);
+      if (faq) schemas.push(faq);
+    } else if (page === 'pricing') {
+      const faq = faqLd('pricing.faq', 4);
+      if (faq) schemas.push(faq);
+    }
+    const jsonLd = schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n  ');
 
     const specials = {
       lang: code,
@@ -87,6 +110,7 @@ for (const { code, dir = 'ltr' } of site.languages) {
       kreosusUrl: link(site.kreosusUrl),
       ogImage,
       ogUrl: canonicalUrl ? `<meta property="og:url" content="${canonicalUrl}">` : '',
+      emailLink: site.email ? ` · <a href="mailto:${escape(site.email)}">${escape(site.email)}</a>` : '',
       jsonLd,
       year: String(new Date().getFullYear()),
       canonical: canonicalUrl ? `<link rel="canonical" href="${canonicalUrl}">` : '',
