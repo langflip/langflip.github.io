@@ -359,7 +359,8 @@
     "product": "Product",
     "download": "Download",
     "support": "Support",
-    "trademark": "WhatsApp, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams are trademarks of their respective owners. LangFlip is not affiliated with or endorsed by them."
+    "trademark": "WhatsApp, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams are trademarks of their respective owners. LangFlip is not affiliated with or endorsed by them.",
+    "madeBy": "Made by Arslan Görkem Şimşek."
   },
   "legal": {
     "updated": "Last updated: December 22, 2026"
