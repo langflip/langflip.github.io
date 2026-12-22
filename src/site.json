@@ -1,0 +1,23 @@
+{
+  "domain": "https://langflip.github.io",
+  "email": "",
+  "chromeUrl": "",
+  "firefoxUrl": "",
+  "edgeUrl": "",
+  "buyMeACoffeeUrl": "https://buymeacoffee.com/gorkems",
+  "kreosusUrl": "https://kreosus.com/gorkemsimsek",
+  "defaultLang": "en",
+  "screenshotLangs": ["en", "tr", "de", "es", "fr", "it", "ru", "ar"],
+  "storeScreenshotLangs": ["en", "tr"],
+  "languages": [
+    { "code": "en", "name": "English" },
+    { "code": "tr", "name": "Türkçe" },
+    { "code": "de", "name": "Deutsch" },
+    { "code": "es", "name": "Español" },
+    { "code": "fr", "name": "Français" },
+    { "code": "it", "name": "Italiano" },
+    { "code": "ru", "name": "Русский" },
+    { "code": "ar", "name": "العربية", "dir": "rtl" }
+  ],
+  "pages": ["index", "features", "pricing", "privacy", "terms"]
+}

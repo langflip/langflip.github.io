@@ -1,0 +1,443 @@
+{
+  "index": {
+    "meta": {
+      "title": "LangFlip — Type in your language, send in theirs",
+      "description": "Free real-time translation inside WhatsApp Web, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams. 100+ languages, voice notes, back-translation preview — no copy-paste."
+    }
+  },
+  "features": {
+    "meta": {
+      "title": "Features — LangFlip",
+      "description": "Per-chat languages, translations under every message, translate on Enter, back-translation preview, voice notes, quotes, DeepL and on-device translation on seven chat apps."
+    },
+    "hero": {
+      "title": "Everything you need to chat",
+      "titleAccent": "in any language",
+      "lead": "LangFlip lives inside the apps you already use. No copy-paste, no extra tabs — type in your language and let the conversation flow."
+    },
+    "gallery": {
+      "eyebrow": "Screenshots",
+      "title": "Works where you chat",
+      "hint": "Click any screenshot to see it full size."
+    },
+    "more": {
+      "title": "And all the small things that matter",
+      "langs": {
+        "title": "100+ languages, 8 UI languages",
+        "text": "From Spanish and Arabic to Japanese, Hindi and Swahili. Right-to-left interfaces like Arabic or Hebrew are mirrored automatically."
+      },
+      "mismatch": {
+        "title": "Language mismatch alert",
+        "text": "If someone suddenly writes in another language, the picker turns orange and the message is translated from the language it was actually written in."
+      },
+      "toggle": {
+        "title": "Show / hide in one click",
+        "text": "Hide every translation with the eye icon or Alt+Shift+T, or click a single translation to collapse it."
+      },
+      "onDevice": {
+        "title": "On-device first",
+        "text": "On Chrome 138+ messages are translated on your computer with the browser's built-in translator whenever the language pair is supported."
+      },
+      "deepl": {
+        "title": "DeepL and formal / informal tone",
+        "text": "Plug in your own DeepL key, see your monthly usage and choose a neutral, formal or informal tone for what you send."
+      },
+      "cache": {
+        "title": "Instant when you come back",
+        "text": "Translations are cached on your device for 30 days, so old chats load instantly — even after a browser restart."
+      },
+      "platforms": {
+        "title": "Per-app on/off",
+        "text": "Turn LangFlip on only for the apps you want, straight from the toolbar popup."
+      },
+      "browsers": {
+        "title": "Chrome, Edge, Brave & Firefox",
+        "text": "One extension for all major desktop browsers, including Firefox 128+."
+      },
+      "safe": {
+        "title": "Safe sending",
+        "text": "If a translation can't be written completely, nothing is sent and your original text is restored."
+      }
+    }
+  },
+  "pricing": {
+    "meta": {
+      "title": "Free — LangFlip",
+      "description": "LangFlip is free: no ads, no account, no paywall. If it helps you, you can support development via Buy Me a Coffee or Kreosus."
+    },
+    "hero": {
+      "title": "Free. Every feature.",
+      "titleAccent": "For everyone.",
+      "lead": "No plans, no limits, no ads, no account. LangFlip is a free, independent project kept alive by people who find it useful."
+    },
+    "sticker": "No paywall",
+    "priceNote": "forever free to use",
+    "included": "Everything is included for everyone — right inside:",
+    "platformsNote": "Including Facebook, Instagram and X mini chat windows.",
+    "f1": {
+      "title": "Instant translation under every message",
+      "text": "Incoming messages, quotes and photo captions in your language, next to the original. Unlimited."
+    },
+    "f2": {
+      "title": "Write in yours, send in theirs",
+      "text": "Just press Enter — your message is translated into their language and sent."
+    },
+    "f3": {
+      "title": "Check before you send",
+      "text": "The back-translation preview shows how your message will read; undo with one click."
+    },
+    "f4": {
+      "title": "Every chat remembers its language",
+      "text": "The other person's language is detected automatically, with a heads-up when a message arrives in another one."
+    },
+    "f5": {
+      "title": "Voice messages, transcribed",
+      "text": "Read voice notes instead of listening, translated, with your own OpenAI, Groq or Gemini key."
+    },
+    "f6": {
+      "title": "Privacy first",
+      "text": "On-device translation in Chrome, optional DeepL. No account, and your keys never leave your device."
+    },
+    "f7": {
+      "title": "100+ languages, 8 UI languages",
+      "text": "Right-to-left languages like Arabic, Persian and Hebrew are aligned automatically."
+    },
+    "support": {
+      "title": "Like it? Buy us a coffee",
+      "lead": "Donations are completely optional and don't unlock anything — everyone gets the same LangFlip. They simply keep the project going.",
+      "bmc": "For supporters around the world — a one-off coffee or a monthly membership.",
+      "bmcBtn": "Support on Buy Me a Coffee",
+      "kreosus": "For supporters in Türkiye — support in Turkish lira with a local payment page.",
+      "kreosusBtn": "Support on Kreosus"
+    },
+    "uses": {
+      "title": "Where your support goes",
+      "li1": "Keeping up when WhatsApp, Telegram & co. change their layout — this happens every few weeks",
+      "li2": "Adding new features and support for more platforms",
+      "li3": "Keeping LangFlip free and ad-free for everyone"
+    },
+    "faq": {
+      "title": "Questions about pricing",
+      "q1": "Is it really free? What's the catch?",
+      "a1": "There is no catch. Every feature is available to everyone, without an account, ads or a usage limit. The project is funded by voluntary donations.",
+      "q2": "Do I need an API key?",
+      "a2": "No. Translation works out of the box. Keys are only needed for optional extras: DeepL as a translation engine and voice note transcription (OpenAI, Groq or Gemini). Those providers bill you directly — Groq and Gemini have free tiers.",
+      "q3": "Do donations unlock anything?",
+      "a3": "No. Donating is a thank-you, not a purchase. Supporters and non-supporters get exactly the same LangFlip.",
+      "q4": "Why not show ads?",
+      "a4": "Ads would mean tracking what you do — in your private chats, of all places. We'd rather keep LangFlip clean and ask for a coffee instead."
+    }
+  },
+  "nav": {
+    "label": "Main navigation",
+    "menu": "Menu",
+    "home": "Home",
+    "features": "Features",
+    "pricing": "Free",
+    "faq": "FAQ",
+    "language": "Language",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "cta": {
+    "addChrome": "Add to Chrome — it's free",
+    "addFirefox": "Add to Firefox",
+    "addEdge": "Add to Edge",
+    "allFeatures": "See all features",
+    "title": "Your next chat doesn't need a dictionary",
+    "text": "Install in 10 seconds. No account, no credit card, no ads."
+  },
+  "common": {
+    "soon": "Coming soon",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image"
+  },
+  "home": {
+    "platformsLabel": "Supported platforms",
+    "chips": {
+      "fbMini": "Facebook mini chat"
+    },
+    "hero": {
+      "eyebrow": "100+ languages · free · no account",
+      "title": "Type in your language.",
+      "titleAccent": "Send in theirs.",
+      "lead": "LangFlip translates every message into your language and sends your replies in your contact's — right inside WhatsApp Web, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams.",
+      "note": "Free · Chrome, Edge, Brave & Firefox · No account needed"
+    },
+    "demo": {
+      "label": "Animated example of a translated chat",
+      "sticker": "Live demo",
+      "youWrote": "You wrote"
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Three steps, zero copy-paste",
+      "s1": {
+        "title": "Open a chat",
+        "text": "A small language picker appears in the chat header and detects your contact's language on its own."
+      },
+      "s2": {
+        "title": "Read in your language",
+        "text": "Every message gets a translation right below it. Click one to hide it, or hide them all at once."
+      },
+      "s3": {
+        "title": "Type in your language",
+        "text": "Press Enter as usual. Your message is translated and sent in their language — with a preview of how it reads."
+      }
+    },
+    "features": {
+      "eyebrow": "Features",
+      "title": "Built for real conversations",
+      "lead": "Everything happens inside the chat app you already use."
+    },
+    "teams": {
+      "eyebrow": "New · Microsoft Teams",
+      "title": "At work, too",
+      "text": "International team? LangFlip now works in Microsoft Teams, so you can write to colleagues in your own language and they read it in theirs.",
+      "li1": "teams.microsoft.com, teams.live.com and teams.cloud.microsoft",
+      "li2": "Quoted replies translated right under the quote",
+      "li3": "Translate-on-Enter and back-translation preview"
+    },
+    "mini": {
+      "eyebrow": "Mini chats",
+      "title": "Even the small chat windows",
+      "text": "Chatting from the Facebook feed, the Instagram home page or the X timeline? The small floating chat windows get their own language picker and translations too.",
+      "li1": "facebook.com docked chats and new message drafts",
+      "li2": "Instagram's floating chat and the X messages drawer",
+      "li3": "Each window remembers its own language"
+    },
+    "privacy": {
+      "eyebrow": "Privacy first",
+      "title": "Your chats stay yours",
+      "lead": "We don't run a server that reads your messages. There is no account and nothing to sign up for.",
+      "c1": {
+        "title": "On-device when possible",
+        "text": "In Chrome 138+ supported languages are translated on your computer. Otherwise text goes straight from your browser to the translation service — never to us."
+      },
+      "c2": {
+        "title": "Keys stay local",
+        "text": "Optional API keys are stored only on your device and are never synced."
+      },
+      "c3": {
+        "title": "You press send",
+        "text": "LangFlip never sends anything on its own. Messages go out only when you press Enter or the send button."
+      }
+    },
+    "support": {
+      "title": "Free, and kept alive by coffee",
+      "text": "No ads, no account, no paywall. If LangFlip saves you some copy-pasting, a coffee helps keep it that way."
+    }
+  },
+  "feat": {
+    "perChat": {
+      "title": "A language for every chat",
+      "short": "Pick your contact's language once — it's remembered for that chat.",
+      "long": "Every conversation can have its own language. LangFlip detects it from recent messages and puts a compact picker right in the chat header.",
+      "li1": "Automatic detection by majority of recent messages",
+      "li2": "Remembered separately for every chat and group",
+      "li3": "Turn off translation for a single chat"
+    },
+    "incoming": {
+      "title": "Translation under every message",
+      "short": "Read the original and the translation together, without leaving the chat.",
+      "long": "Incoming and sent messages get a translation directly below the original, labeled with the language pair, so you never lose context.",
+      "li1": "Original text always stays visible",
+      "li2": "Click a translation to collapse it",
+      "li3": "Alerts when someone switches language"
+    },
+    "outgoing": {
+      "title": "Translate before you send",
+      "short": "Write in your language and press Enter — it goes out in theirs.",
+      "long": "Type naturally in your own language. Use the translate button next to send, or just press Enter and your message is translated automatically before it is sent.",
+      "li1": "Auto-translate on Enter or the send button",
+      "li2": "Works in photo and video captions too",
+      "li3": "Never sends a half-written translation"
+    },
+    "back": {
+      "title": "See what they will read",
+      "short": "A back-translation preview shows how your message reads, with one-click undo.",
+      "long": "After translating, a small preview translates your message back into your language so you can check the meaning before you send. Not happy? Restore the original in one click.",
+      "li1": "Back-translation into your own language",
+      "li2": "One-click restore of the original text",
+      "li3": "Catch misunderstandings before they happen"
+    },
+    "voice": {
+      "title": "Voice notes, transcribed",
+      "short": "Turn voice messages into text and read them in your language.",
+      "long": "Play a voice message and get a written transcript with a translation underneath. Works on WhatsApp Web, Telegram, Instagram and X with your own OpenAI, Groq or Gemini key.",
+      "li1": "Transcript + translation under the voice note",
+      "li2": "Your own key, stored only on your device",
+      "li3": "Groq and Gemini have free tiers"
+    },
+    "quotes": {
+      "title": "Quotes & captions",
+      "short": "Quoted replies and photo or video captions are translated as well."
+    },
+    "engines": {
+      "title": "Pick your engine",
+      "short": "On-device translation, Google with an automatic fallback, or DeepL with your own key."
+    },
+    "teams": {
+      "title": "Microsoft Teams",
+      "long": "Work chats with colleagues abroad, without switching to a translator tab. The language picker sits next to the header icons and every message gets its translation.",
+      "li1": "Works on all Teams web addresses",
+      "li2": "Quoted replies translated under the quote",
+      "li3": "Translate-on-Enter in the Teams editor"
+    },
+    "mini": {
+      "title": "Mini chat windows",
+      "short": "Works in Facebook's docked chats, Instagram's floating chat and the X messages drawer.",
+      "long": "You don't have to open the full messenger. Small chat windows on Facebook, Instagram and X get the same language picker, translations and translate button.",
+      "li1": "facebook.com docked chats and drafts",
+      "li2": "X messages drawer on the home page",
+      "li3": "Same features as the full chat page"
+    }
+  },
+  "shots": {
+    "whatsapp": {
+      "alt": "WhatsApp Web chat with a language picker next to the contact and translations under messages",
+      "caption": "Per-chat language and translations under messages"
+    },
+    "telegram": {
+      "alt": "Telegram Web chat with translated messages",
+      "caption": "Incoming and sent messages translated"
+    },
+    "discord": {
+      "alt": "Discord direct message with translate button before sending",
+      "caption": "Translate before you send"
+    },
+    "instagram": {
+      "alt": "Instagram direct messages with translations",
+      "caption": "Instagram DMs in your language"
+    },
+    "messenger": {
+      "alt": "Messenger chat with a back-translation preview",
+      "caption": "Back-translation preview with undo"
+    },
+    "x": {
+      "alt": "X direct messages with translations",
+      "caption": "X messages page"
+    },
+    "teams": {
+      "alt": "Microsoft Teams chat with a Korean colleague, translated into your language",
+      "caption": "Work chats with colleagues abroad"
+    },
+    "facebookMini": {
+      "alt": "Facebook feed with a docked mini chat window showing translations",
+      "caption": "Docked mini chat on facebook.com"
+    },
+    "xMini": {
+      "alt": "X home page with the messages drawer showing translations",
+      "caption": "Messages drawer on the X home page"
+    },
+    "voice": {
+      "alt": "Voice message transcribed and translated in WhatsApp Web",
+      "caption": "Voice note transcript and translation"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": "Which apps does LangFlip support?",
+    "a1": "WhatsApp Web, Telegram Web, Discord, Instagram direct messages, Facebook Messenger (messenger.com and the chat windows on facebook.com), X (Twitter) messages including the messages drawer, and Microsoft Teams.",
+    "q2": "Is it free?",
+    "a2": "Yes, completely. There are no paid plans, no ads and no usage limits. If you like it, you can support the project with a voluntary donation.",
+    "q3": "Can the extension send messages by itself?",
+    "a3": "No. It only translates the text in the input box. A message is sent only when you press Enter or click send — exactly as without the extension.",
+    "q4": "Do you read or store my messages?",
+    "a4": "No. We don't have a server for your chats. Text is translated on your device when possible, otherwise sent directly from your browser to the translation service. Cached translations stay on your device.",
+    "q5": "Which translation engine is used?",
+    "a5": "Chrome's built-in on-device translator when available, then Google Translate with MyMemory as a fallback. You can switch to DeepL with your own key. Voice notes are transcribed with OpenAI, Groq or Gemini using your own key.",
+    "q6": "Does it work on my phone?",
+    "a6": "LangFlip is a desktop browser extension for Chrome, Edge, Brave and Firefox. Mobile apps are not supported.",
+    "q7": "Something looks broken in a chat app. What can I do?",
+    "a7": "Chat apps change their layout often. Open the LangFlip popup, tap the help (?) icon and send the diagnostic report — it never contains message text, names or keys — and we'll fix it."
+  },
+  "footer": {
+    "tagline": "Type in your language. Send in theirs.",
+    "made": "An independent project, funded by coffee ☕",
+    "product": "Product",
+    "download": "Download",
+    "support": "Support",
+    "trademark": "WhatsApp, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams are trademarks of their respective owners. LangFlip is not affiliated with or endorsed by them."
+  },
+  "legal": {
+    "updated": "Last updated: December 22, 2026"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Privacy Policy — LangFlip",
+      "description": "How LangFlip handles your messages, settings, API keys and privacy."
+    },
+    "hero": {
+      "title": "Privacy Policy",
+      "lead": "Plain-language summary of what LangFlip does and does not do with your data."
+    },
+    "s1": {
+      "title": "1. We do not collect or store your messages",
+      "p1": "LangFlip does not operate a server that reads, logs or stores your chat messages, contacts or browsing history. We do not sell user data and we do not use it for advertising. There is no account and no analytics."
+    },
+    "s2": {
+      "title": "2. What is stored locally on your device",
+      "li1": "Your preferences (native language, interface language, enabled apps and per-chat language choices) are stored in your browser via chrome.storage.",
+      "li2": "Optional API keys you enter (DeepL, OpenAI, Groq or Gemini) are stored only in chrome.storage.local on your device and are never synced or sent to us.",
+      "li3": "If you send a diagnostic report for support, it contains only element counts and layout structure — never message text, contact names or API keys. You see the report before sending it.",
+      "li4": "Translations are cached in your browser's local database (IndexedDB) for up to 30 days so chats load faster. You can clear the cache at any time in the settings."
+    },
+    "s3": {
+      "title": "3. Third-party services",
+      "p1": "To translate or transcribe content, your browser sends the relevant text or audio directly to the service you use:",
+      "li1": "On-device translation: in Chrome 138+, supported language pairs are translated by the browser's built-in translator and never leave your computer.",
+      "li2": "Translation: otherwise Google Translate (and MyMemory as a fallback) receives only the message text needed for translation. If you add your own DeepL key, DeepL receives it instead, under its own privacy policy.",
+      "li3": "Voice notes (optional): if you enable transcription with your own key, the audio you play is sent directly from your browser to OpenAI, Groq or Google Gemini. On Instagram and Messenger the extension downloads the voice file from Meta's media servers without your cookies in order to do this.",
+      "li4": "We never receive copies of these requests or their results.",
+      "li5": "Donations: if you choose to donate, payment is handled entirely by Buy Me a Coffee or Kreosus under their policies; we never see your card details."
+    },
+    "s4": {
+      "title": "4. Permissions",
+      "p1": "LangFlip requests only the permissions required to show translations inside supported chat web apps (WhatsApp Web, Telegram Web, Discord, Instagram, Messenger, X and Microsoft Teams), to reach the translation and transcription services listed above, and to save your settings."
+    },
+    "s5": {
+      "title": "5. Your control",
+      "p1": "You can disable translation per chat, per app or globally at any time. Removing the extension deletes all locally stored settings, keys and cached translations."
+    },
+    "s6": {
+      "title": "6. Changes & contact",
+      "p1": "If we ever add optional online features, we will update this policy before they are enabled. For privacy questions, use the support link on the store listing or the diagnostic e-mail button in the extension."
+    }
+  },
+  "terms": {
+    "meta": {
+      "title": "Terms of Service — LangFlip",
+      "description": "Terms of use and donation terms for the LangFlip browser extension and website."
+    },
+    "hero": {
+      "title": "Terms of Service",
+      "lead": "Clear terms for using the LangFlip browser extension and website."
+    },
+    "s1": {
+      "title": "1. The service",
+      "p1": "LangFlip is an independent browser extension — not made by Google, WhatsApp, Telegram, Discord, Meta, X or Microsoft. By installing or using the extension, you agree to these terms."
+    },
+    "s2": {
+      "title": "2. How the extension works",
+      "p1": "LangFlip translates messages you read and, when you choose, translates the text in your message box before you send it. The extension never sends messages on its own; messages are sent only when you press Enter or click send."
+    },
+    "s3": {
+      "title": "3. Free of charge",
+      "p1": "LangFlip is free to use. There are no paid plans, subscriptions or in-app purchases. Optional third-party services you connect with your own API key (such as DeepL, OpenAI, Groq or Gemini) are governed and billed by those providers."
+    },
+    "s4": {
+      "title": "4. Donations",
+      "p1": "Donations through Buy Me a Coffee or Kreosus are voluntary and do not purchase any product, feature or service. Payments, receipts and any refund requests are handled by the respective platform under its own terms."
+    },
+    "s5": {
+      "title": "5. Translation accuracy & disclaimer",
+      "p1": "Machine translations can contain errors. LangFlip provides a back-translation preview and one-click undo so you can review important messages, but it is provided \"as is\" and we are not liable for misunderstandings or losses caused by translation errors or changes in third-party chat apps."
+    },
+    "s6": {
+      "title": "6. Acceptable use",
+      "p1": "You agree to use LangFlip in compliance with the terms of the messaging platforms you use and applicable laws."
+    }
+  }
+}

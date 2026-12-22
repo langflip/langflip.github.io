@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="{{@lang}}" dir="{{@dir}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{@title}}</title>
+  <meta name="description" content="{{@description}}">
+  <meta name="theme-color" content="#ff5a3c">
+  <meta property="og:title" content="{{@title}}">
+  <meta property="og:description" content="{{@description}}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LangFlip">
+  <meta property="og:image" content="{{@ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  {{@canonical}}
+  {{@hreflang}}
+  <link rel="icon" href="{{@root}}assets/img/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{@root}}assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="{{@root}}assets/css/site.css">
+</head>
+<body data-close="{{common.close}}" data-prev="{{common.prev}}" data-next="{{common.next}}">
+  <header class="site-header">
+    <nav class="nav container" aria-label="{{nav.label}}">
+      <a class="brand wordmark" href="index.html"><img src="{{@root}}assets/img/logo.png" alt="" width="34" height="34"><span>Lang<b>Flip</b></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="{{nav.menu}}">☰</button>
+      <div class="nav-links">
+        <a href="index.html" {{@cur:index}}>{{nav.home}}</a>
+        <a href="features.html" {{@cur:features}}>{{nav.features}}</a>
+        <a href="pricing.html" {{@cur:pricing}}>{{nav.pricing}}</a>
+        <a href="index.html#faq">{{nav.faq}}</a>
+        <select class="lang-select" aria-label="{{nav.language}}">{{@langOptions}}</select>
+        <a class="btn btn-primary btn-sm" href="{{@chromeUrl}}">{{cta.addChrome}}</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+{{@content}}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand wordmark" href="index.html"><img src="{{@root}}assets/img/logo.png" alt="" width="34" height="34"><span>Lang<b>Flip</b></span></a>
+          <p>{{footer.tagline}}</p>
+          <p class="footer-made">{{footer.made}}</p>
+        </div>
+        <div>
+          <h4>{{footer.product}}</h4>
+          <ul>
+            <li><a href="features.html">{{nav.features}}</a></li>
+            <li><a href="pricing.html">{{nav.pricing}}</a></li>
+            <li><a href="index.html#faq">{{nav.faq}}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>{{footer.download}}</h4>
+          <ul>
+            <li><a href="{{@chromeUrl}}">Chrome · Brave</a></li>
+            <li><a href="{{@edgeUrl}}">Microsoft Edge</a></li>
+            <li><a href="{{@firefoxUrl}}">Firefox</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>{{footer.support}}</h4>
+          <ul>
+            <li><a href="{{@bmcUrl}}" target="_blank" rel="noopener">☕ Buy Me a Coffee</a></li>
+            <li><a href="{{@kreosusUrl}}" target="_blank" rel="noopener">💛 Kreosus</a></li>
+            <li><a href="privacy.html">{{nav.privacy}}</a></li>
+            <li><a href="terms.html">{{nav.terms}}</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal">© {{@year}} LangFlip. {{footer.trademark}}</p>
+    </div>
+  </footer>
+  <script src="{{@root}}assets/js/site.js" defer></script>
+</body>
+</html>

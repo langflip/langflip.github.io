@@ -1,0 +1,85 @@
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+          <span class="eyebrow">{{nav.pricing}}</span>
+          <h1>{{pricing.hero.title}} <span class="scribble grad-text">{{pricing.hero.titleAccent}}</span></h1>
+          <p class="lead">{{pricing.hero.lead}}</p>
+        </div>
+
+        <div class="price-split">
+          <div class="free-card reveal">
+            <span class="sticker">{{pricing.sticker}}</span>
+            <div class="price">$0<small>{{pricing.priceNote}}</small></div>
+            <p class="muted" style="margin-top:12px">{{pricing.included}}</p>
+            <ul class="chips plan-apps">
+              <li class="chip"><span class="dot" style="--c:#25d366"></span>WhatsApp Web</li>
+              <li class="chip"><span class="dot" style="--c:#2aabee"></span>Telegram</li>
+              <li class="chip"><span class="dot" style="--c:#5865f2"></span>Discord</li>
+              <li class="chip"><span class="dot" style="--c:#e1306c"></span>Instagram</li>
+              <li class="chip"><span class="dot" style="--c:#0084ff"></span>Messenger</li>
+              <li class="chip"><span class="dot" style="--c:#1d9bf0"></span>X</li>
+              <li class="chip"><span class="dot" style="--c:#5b5fc7"></span>Microsoft Teams</li>
+            </ul>
+            <p class="plan-note">{{pricing.platformsNote}}</p>
+            <ul class="plan-feats">
+              <li><span class="icon-badge" style="--c:#0ea5e9">💬</span><div><b>{{pricing.f1.title}}</b><span>{{pricing.f1.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#8b5cf6">✍️</span><div><b>{{pricing.f2.title}}</b><span>{{pricing.f2.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#16a34a">🔁</span><div><b>{{pricing.f3.title}}</b><span>{{pricing.f3.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#f59e0b">🧠</span><div><b>{{pricing.f4.title}}</b><span>{{pricing.f4.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#ec4899">🎙️</span><div><b>{{pricing.f5.title}}</b><span>{{pricing.f5.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#14b8a6">🔒</span><div><b>{{pricing.f6.title}}</b><span>{{pricing.f6.text}}</span></div></li>
+              <li><span class="icon-badge" style="--c:#ff7a2f">🌍</span><div><b>{{pricing.f7.title}}</b><span>{{pricing.f7.text}}</span></div></li>
+            </ul>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="{{@chromeUrl}}">{{cta.addChrome}}</a>
+              <a class="btn btn-ghost" href="{{@edgeUrl}}">{{cta.addEdge}}</a>
+              <a class="btn btn-ghost" href="{{@firefoxUrl}}">{{cta.addFirefox}}</a>
+            </div>
+          </div>
+
+          <aside id="support" class="coffee-card reveal">
+            <span class="coffee-cup" aria-hidden="true">☕</span>
+            <h2>{{pricing.support.title}}</h2>
+            <p>{{pricing.support.lead}}</p>
+            <div class="donate-option">
+              <span class="flag" aria-hidden="true">🌍</span>
+              <div>
+                <h3>Buy Me a Coffee</h3>
+                <p>{{pricing.support.bmc}}</p>
+              </div>
+              <a class="btn btn-bmc" href="{{@bmcUrl}}" target="_blank" rel="noopener">☕ {{pricing.support.bmcBtn}}</a>
+            </div>
+            <div class="donate-option">
+              <span class="flag" aria-hidden="true">🇹🇷</span>
+              <div>
+                <h3>Kreosus</h3>
+                <p>{{pricing.support.kreosus}}</p>
+              </div>
+              <a class="btn btn-kreosus" href="{{@kreosusUrl}}" target="_blank" rel="noopener">💛 {{pricing.support.kreosusBtn}}</a>
+            </div>
+            <div class="uses">
+              <h3>{{pricing.uses.title}}</h3>
+              <ul class="check-list">
+                <li>{{pricing.uses.li1}}</li>
+                <li>{{pricing.uses.li2}}</li>
+                <li>{{pricing.uses.li3}}</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>{{pricing.faq.title}}</h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>{{pricing.faq.q1}}</summary><p>{{pricing.faq.a1}}</p></details>
+          <details><summary>{{pricing.faq.q2}}</summary><p>{{pricing.faq.a2}}</p></details>
+          <details><summary>{{pricing.faq.q3}}</summary><p>{{pricing.faq.a3}}</p></details>
+          <details><summary>{{pricing.faq.q4}}</summary><p>{{pricing.faq.a4}}</p></details>
+        </div>
+      </div>
+    </section>

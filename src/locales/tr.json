@@ -1,0 +1,443 @@
+{
+  "index": {
+    "meta": {
+      "title": "LangFlip — Kendi dilinde yaz, onun dilinde gönder",
+      "description": "WhatsApp Web, Telegram, Discord, Instagram, Messenger, X ve Microsoft Teams içinde ücretsiz anlık çeviri. 100+ dil, sesli mesaj, geri çeviri önizlemesi — kopyala-yapıştır yok."
+    }
+  },
+  "features": {
+    "meta": {
+      "title": "Özellikler — LangFlip",
+      "description": "Sohbet başına dil, her mesajın altında çeviri, Enter'da çeviri, geri çeviri önizlemesi, sesli mesaj, alıntılar, DeepL ve cihaz içi çeviri — yedi sohbet uygulamasında."
+    },
+    "hero": {
+      "title": "Her dilde sohbet için",
+      "titleAccent": "ihtiyacın olan her şey",
+      "lead": "LangFlip zaten kullandığın uygulamaların içinde çalışır. Kopyala-yapıştır yok, ekstra sekme yok — kendi dilinde yaz, sohbet aksın."
+    },
+    "gallery": {
+      "eyebrow": "Ekran görüntüleri",
+      "title": "Sohbet ettiğin her yerde",
+      "hint": "Büyük hâlini görmek için herhangi bir görsele tıkla."
+    },
+    "more": {
+      "title": "Ve fark yaratan küçük detaylar",
+      "langs": {
+        "title": "100+ dil, 8 arayüz dili",
+        "text": "İspanyolca ve Arapçadan Japonca, Hintçe ve Svahiliye kadar. Arapça, İbranice gibi sağdan sola arayüzler otomatik aynalanır."
+      },
+      "mismatch": {
+        "title": "Dil uyumsuzluğu uyarısı",
+        "text": "Biri aniden başka bir dilde yazarsa dil seçici turuncuya döner ve mesaj gerçekte yazıldığı dilden çevrilir."
+      },
+      "toggle": {
+        "title": "Tek tıkla göster / gizle",
+        "text": "Göz ikonu veya Alt+Shift+T ile tüm çevirileri gizle ya da tek bir çeviriye tıklayıp katla."
+      },
+      "onDevice": {
+        "title": "Önce cihaz içinde",
+        "text": "Chrome 138+ sürümünde dil çifti destekleniyorsa mesajlar tarayıcının yerleşik çevirmeniyle bilgisayarında çevrilir."
+      },
+      "deepl": {
+        "title": "DeepL ve resmî / samimi üslup",
+        "text": "Kendi DeepL anahtarını ekle, aylık kullanımını gör ve gönderdiğin mesajlar için nötr, resmî veya samimi üslup seç."
+      },
+      "cache": {
+        "title": "Döndüğünde anında",
+        "text": "Çeviriler 30 gün boyunca cihazında saklanır; eski sohbetler tarayıcıyı yeniden başlatsan bile anında yüklenir."
+      },
+      "platforms": {
+        "title": "Uygulama bazlı aç/kapa",
+        "text": "LangFlip'i yalnızca istediğin uygulamalarda aç — doğrudan araç çubuğundaki mini ekrandan."
+      },
+      "browsers": {
+        "title": "Chrome, Edge, Brave ve Firefox",
+        "text": "Firefox 128+ dahil tüm büyük masaüstü tarayıcılar için tek eklenti."
+      },
+      "safe": {
+        "title": "Güvenli gönderim",
+        "text": "Çeviri kutuya eksiksiz yazılamazsa hiçbir şey gönderilmez ve orijinal metnin geri yüklenir."
+      }
+    }
+  },
+  "pricing": {
+    "meta": {
+      "title": "Ücretsiz — LangFlip",
+      "description": "LangFlip ücretsiz: reklam yok, hesap yok, ücretli özellik yok. İşine yarıyorsa Buy Me a Coffee veya Kreosus üzerinden destek olabilirsin."
+    },
+    "hero": {
+      "title": "Ücretsiz. Tüm özellikleriyle.",
+      "titleAccent": "Herkes için.",
+      "lead": "Paket yok, limit yok, reklam yok, hesap yok. LangFlip, işine yarayan insanların desteğiyle yaşayan ücretsiz ve bağımsız bir proje."
+    },
+    "sticker": "Ücretli özellik yok",
+    "priceNote": "kullanımı tamamen ücretsiz",
+    "included": "Her şey herkes için dahil — şu uygulamaların içinde çalışır:",
+    "platformsNote": "Facebook, Instagram ve X mini sohbet pencereleri dahil.",
+    "f1": {
+      "title": "Her mesajın altında anında çeviri",
+      "text": "Gelen mesajlar, alıntılar ve fotoğraf açıklamaları orijinaliyle birlikte kendi dilinde. Sınırsız."
+    },
+    "f2": {
+      "title": "Kendi dilinde yaz, onun dilinde gönder",
+      "text": "Enter'a bas yeter; mesajın karşı tarafın diline çevrilip gönderilir."
+    },
+    "f3": {
+      "title": "Göndermeden önce kontrol et",
+      "text": "Geri çeviri önizlemesi mesajının nasıl okunacağını gösterir; beğenmezsen tek tıkla geri al."
+    },
+    "f4": {
+      "title": "Her sohbet kendi dilini hatırlar",
+      "text": "Karşı tarafın dili otomatik algılanır; başka dilde mesaj gelirse seni uyarır."
+    },
+    "f5": {
+      "title": "Sesli mesajlar yazıya dökülür",
+      "text": "Kendi OpenAI, Groq veya Gemini anahtarınla dinlemeden oku, kendi dilinde anla."
+    },
+    "f6": {
+      "title": "Önce gizlilik",
+      "text": "Chrome'da cihaz içi çeviri, isteğe bağlı DeepL. Hesap yok, anahtarların cihazından çıkmaz."
+    },
+    "f7": {
+      "title": "100+ dil, 8 arayüz dili",
+      "text": "Arapça, Farsça ve İbranice gibi sağdan sola dillerde hizalama otomatik."
+    },
+    "support": {
+      "title": "Beğendin mi? Bir kahve ısmarla",
+      "lead": "Bağış tamamen isteğe bağlı ve hiçbir şeyin kilidini açmaz — herkes aynı LangFlip'i kullanır. Sadece projenin devam etmesini sağlar.",
+      "bmc": "Dünyanın her yerinden destekçiler için — tek seferlik bir kahve ya da aylık üyelik.",
+      "bmcBtn": "Buy Me a Coffee ile destek ol",
+      "kreosus": "Türkiye'deki destekçiler için — yerli ödeme sayfasıyla Türk lirası olarak destek ol.",
+      "kreosusBtn": "Kreosus ile destek ol"
+    },
+    "uses": {
+      "title": "Desteğin nereye gidiyor",
+      "li1": "WhatsApp, Telegram ve diğerleri arayüzlerini değiştirdiğinde eklentiyi hemen uyarlamaya — bu birkaç haftada bir oluyor",
+      "li2": "Yeni özellikler ve daha fazla platform desteği eklemeye",
+      "li3": "LangFlip'i herkes için ücretsiz ve reklamsız tutmaya"
+    },
+    "faq": {
+      "title": "Fiyatlama hakkında sorular",
+      "q1": "Gerçekten ücretsiz mi? İşin içinde bir iş var mı?",
+      "a1": "Yok. Tüm özellikler herkese açık; hesap, reklam ya da kullanım limiti yok. Proje gönüllü bağışlarla sürdürülüyor.",
+      "q2": "API anahtarı gerekiyor mu?",
+      "a2": "Hayır. Çeviri kurulumdan hemen sonra çalışır. Anahtar yalnızca isteğe bağlı ekstralar için gerekir: çeviri motoru olarak DeepL ve sesli mesaj dökümü (OpenAI, Groq veya Gemini). Bu sağlayıcılar seni doğrudan ücretlendirir — Groq ve Gemini'nin ücretsiz katmanları var.",
+      "q3": "Bağış bir şeyin kilidini açıyor mu?",
+      "a3": "Hayır. Bağış bir teşekkürdür, satın alma değil. Destek olan da olmayan da birebir aynı LangFlip'i kullanır.",
+      "q4": "Neden reklam göstermiyorsunuz?",
+      "a4": "Reklam, yaptıklarını takip etmek demek — hem de özel sohbetlerinde. LangFlip'i temiz tutup bir kahve istemeyi tercih ediyoruz."
+    }
+  },
+  "nav": {
+    "label": "Ana menü",
+    "menu": "Menü",
+    "home": "Ana sayfa",
+    "features": "Özellikler",
+    "pricing": "Ücretsiz",
+    "faq": "SSS",
+    "language": "Dil",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Koşulları"
+  },
+  "cta": {
+    "addChrome": "Chrome'a ekle — ücretsiz",
+    "addFirefox": "Firefox'a ekle",
+    "addEdge": "Edge'e ekle",
+    "allFeatures": "Tüm özellikleri gör",
+    "title": "Bir sonraki sohbetin sözlüğe ihtiyaç duymasın",
+    "text": "10 saniyede kur. Hesap yok, kredi kartı yok, reklam yok."
+  },
+  "common": {
+    "soon": "Yakında",
+    "close": "Kapat",
+    "prev": "Önceki görsel",
+    "next": "Sonraki görsel"
+  },
+  "home": {
+    "platformsLabel": "Desteklenen platformlar",
+    "chips": {
+      "fbMini": "Facebook mini sohbet"
+    },
+    "hero": {
+      "eyebrow": "100+ dil · ücretsiz · hesap yok",
+      "title": "Kendi dilinde yaz.",
+      "titleAccent": "Onun dilinde gönder.",
+      "lead": "LangFlip her mesajı senin diline çevirir, yanıtlarını karşı tarafın dilinde gönderir — doğrudan WhatsApp Web, Telegram, Discord, Instagram, Messenger, X ve Microsoft Teams içinde.",
+      "note": "Ücretsiz · Chrome, Edge, Brave ve Firefox · Hesap gerekmez"
+    },
+    "demo": {
+      "label": "Çevrilmiş bir sohbetin animasyonlu örneği",
+      "sticker": "Canlı demo",
+      "youWrote": "Senin yazdığın"
+    },
+    "how": {
+      "eyebrow": "Nasıl çalışır",
+      "title": "Üç adım, sıfır kopyala-yapıştır",
+      "s1": {
+        "title": "Bir sohbet aç",
+        "text": "Sohbet başlığında küçük bir dil seçici belirir ve karşı tarafın dilini kendisi algılar."
+      },
+      "s2": {
+        "title": "Kendi dilinde oku",
+        "text": "Her mesajın hemen altında çevirisi çıkar. Birine tıklayıp gizleyebilir ya da hepsini tek seferde kapatabilirsin."
+      },
+      "s3": {
+        "title": "Kendi dilinde yaz",
+        "text": "Her zamanki gibi Enter'a bas. Mesajın onun diline çevrilip gönderilir — nasıl okunacağını gösteren bir önizlemeyle."
+      }
+    },
+    "features": {
+      "eyebrow": "Özellikler",
+      "title": "Gerçek sohbetler için yapıldı",
+      "lead": "Her şey zaten kullandığın sohbet uygulamasının içinde olur."
+    },
+    "teams": {
+      "eyebrow": "Yeni · Microsoft Teams",
+      "title": "İş sohbetlerinde de",
+      "text": "Uluslararası bir ekipte misin? LangFlip artık Microsoft Teams'te de çalışıyor; iş arkadaşlarına kendi dilinde yaz, onlar kendi dillerinde okusun.",
+      "li1": "teams.microsoft.com, teams.live.com ve teams.cloud.microsoft",
+      "li2": "Alıntılı yanıtlar alıntının hemen altında çevrilir",
+      "li3": "Enter'da çeviri ve geri çeviri önizlemesi"
+    },
+    "mini": {
+      "eyebrow": "Mini sohbetler",
+      "title": "Küçük sohbet pencerelerinde bile",
+      "text": "Facebook akışından, Instagram ana sayfasından ya da X zaman akışından mı yazışıyorsun? Yüzen küçük sohbet pencereleri de kendi dil seçicisini ve çevirilerini alır.",
+      "li1": "facebook.com alt köşe sohbetleri ve yeni mesaj taslakları",
+      "li2": "Instagram'ın yüzen sohbeti ve X mesaj çekmecesi",
+      "li3": "Her pencere kendi dilini hatırlar"
+    },
+    "privacy": {
+      "eyebrow": "Önce gizlilik",
+      "title": "Sohbetlerin sende kalır",
+      "lead": "Mesajlarını okuyan bir sunucumuz yok. Hesap yok, üye olunacak bir şey yok.",
+      "c1": {
+        "title": "Mümkünse cihaz içinde",
+        "text": "Chrome 138+ sürümünde desteklenen diller bilgisayarında çevrilir. Aksi hâlde metin tarayıcından doğrudan çeviri servisine gider — asla bize değil."
+      },
+      "c2": {
+        "title": "Anahtarlar cihazında",
+        "text": "İsteğe bağlı API anahtarları yalnızca cihazında saklanır ve asla senkronize edilmez."
+      },
+      "c3": {
+        "title": "Göndere sen basarsın",
+        "text": "LangFlip kendi kendine hiçbir şey göndermez. Mesajlar yalnızca Enter'a ya da gönder butonuna bastığında gider."
+      }
+    },
+    "support": {
+      "title": "Ücretsiz ve kahveyle yaşıyor",
+      "text": "Reklam yok, hesap yok, ücretli özellik yok. LangFlip seni kopyala-yapıştırdan kurtarıyorsa bir kahve, böyle kalmasına yardım eder."
+    }
+  },
+  "feat": {
+    "perChat": {
+      "title": "Her sohbete ayrı dil",
+      "short": "Karşı tarafın dilini bir kez seç — o sohbet için hatırlanır.",
+      "long": "Her konuşmanın kendi dili olabilir. LangFlip dili son mesajlardan algılar ve sohbet başlığına küçük bir seçici yerleştirir.",
+      "li1": "Son mesajların çoğunluğuna göre otomatik algılama",
+      "li2": "Her sohbet ve grup için ayrı hatırlanır",
+      "li3": "Tek bir sohbette çeviriyi kapatabilirsin"
+    },
+    "incoming": {
+      "title": "Her mesajın altında çeviri",
+      "short": "Orijinali ve çeviriyi birlikte oku, sohbetten çıkmadan.",
+      "long": "Gelen ve gönderilen mesajların çevirisi, dil çifti etiketiyle doğrudan orijinalin altında görünür; bağlamı hiç kaybetmezsin.",
+      "li1": "Orijinal metin her zaman görünür kalır",
+      "li2": "Çeviriye tıklayınca katlanır",
+      "li3": "Biri dil değiştirdiğinde uyarır"
+    },
+    "outgoing": {
+      "title": "Göndermeden önce çevir",
+      "short": "Kendi dilinde yaz ve Enter'a bas — onun dilinde gitsin.",
+      "long": "Doğal şekilde kendi dilinde yaz. Gönder butonunun yanındaki çeviri butonunu kullan ya da sadece Enter'a bas; mesajın gönderilmeden önce otomatik çevrilir.",
+      "li1": "Enter'da veya gönder butonunda otomatik çeviri",
+      "li2": "Fotoğraf ve video açıklamalarında da çalışır",
+      "li3": "Yarım kalmış bir çeviriyi asla göndermez"
+    },
+    "back": {
+      "title": "Onun ne okuyacağını gör",
+      "short": "Geri çeviri önizlemesi mesajının nasıl okunacağını gösterir, tek tıkla geri alırsın.",
+      "long": "Çeviriden sonra küçük bir önizleme mesajını senin diline geri çevirir; göndermeden önce anlamı kontrol edersin. Beğenmedin mi? Orijinale tek tıkla dön.",
+      "li1": "Kendi diline geri çeviri",
+      "li2": "Orijinal metne tek tıkla dönüş",
+      "li3": "Yanlış anlaşılmaları baştan yakala"
+    },
+    "voice": {
+      "title": "Sesli mesajlar yazıya dökülür",
+      "short": "Sesli mesajları metne çevir ve kendi dilinde oku.",
+      "long": "Sesli mesajı oynat; altında yazılı dökümü ve çevirisi çıksın. Kendi OpenAI, Groq veya Gemini anahtarınla WhatsApp Web, Telegram, Instagram ve X'te çalışır.",
+      "li1": "Sesli mesajın altında döküm + çeviri",
+      "li2": "Anahtarın yalnızca cihazında saklanır",
+      "li3": "Groq ve Gemini'nin ücretsiz katmanı var"
+    },
+    "quotes": {
+      "title": "Alıntılar ve açıklamalar",
+      "short": "Alıntılı yanıtlar ile fotoğraf ve video açıklamaları da çevrilir."
+    },
+    "engines": {
+      "title": "Motorunu seç",
+      "short": "Cihaz içi çeviri, otomatik yedekli Google ya da kendi anahtarınla DeepL."
+    },
+    "teams": {
+      "title": "Microsoft Teams",
+      "long": "Yurtdışındaki iş arkadaşlarınla yazışırken çeviri sekmesine geçmene gerek yok. Dil seçici başlıktaki ikonların yanında durur, her mesajın çevirisi altında çıkar.",
+      "li1": "Tüm Teams web adreslerinde çalışır",
+      "li2": "Alıntılı yanıtlar alıntının altında çevrilir",
+      "li3": "Teams editöründe Enter'da çeviri"
+    },
+    "mini": {
+      "title": "Mini sohbet pencereleri",
+      "short": "Facebook'un alt köşe sohbetlerinde, Instagram'ın yüzen sohbetinde ve X mesaj çekmecesinde de çalışır.",
+      "long": "Tam mesajlaşma sayfasını açmana gerek yok. Facebook, Instagram ve X'teki küçük sohbet pencereleri de aynı dil seçiciyi, çevirileri ve çeviri butonunu alır.",
+      "li1": "facebook.com alt köşe sohbetleri ve taslaklar",
+      "li2": "Ana sayfadaki X mesaj çekmecesi",
+      "li3": "Tam sohbet sayfasıyla aynı özellikler"
+    }
+  },
+  "shots": {
+    "whatsapp": {
+      "alt": "Kişi adının yanında dil seçici ve mesajların altında çevirilerle WhatsApp Web sohbeti",
+      "caption": "Sohbet başına dil ve mesaj altında çeviri"
+    },
+    "telegram": {
+      "alt": "Çevrilmiş mesajlarla Telegram Web sohbeti",
+      "caption": "Gelen ve giden mesajlar çevrilir"
+    },
+    "discord": {
+      "alt": "Göndermeden önce çeviri butonuyla Discord özel mesajı",
+      "caption": "Göndermeden önce çevir"
+    },
+    "instagram": {
+      "alt": "Çevirilerle Instagram direkt mesajları",
+      "caption": "Instagram DM'leri kendi dilinde"
+    },
+    "messenger": {
+      "alt": "Geri çeviri önizlemesiyle Messenger sohbeti",
+      "caption": "Geri alınabilen geri çeviri önizlemesi"
+    },
+    "x": {
+      "alt": "Çevirilerle X direkt mesajları",
+      "caption": "X mesajlar sayfası"
+    },
+    "teams": {
+      "alt": "Koreli bir iş arkadaşıyla, senin diline çevrilmiş Microsoft Teams sohbeti",
+      "caption": "Yurtdışındaki iş arkadaşlarıyla iş sohbetleri"
+    },
+    "facebookMini": {
+      "alt": "Facebook akışında çeviri gösteren alt köşe mini sohbet penceresi",
+      "caption": "facebook.com'da alt köşe mini sohbet"
+    },
+    "xMini": {
+      "alt": "X ana sayfasında çeviri gösteren mesaj çekmecesi",
+      "caption": "X ana sayfasındaki mesaj çekmecesi"
+    },
+    "voice": {
+      "alt": "WhatsApp Web'de yazıya dökülüp çevrilen sesli mesaj",
+      "caption": "Sesli mesaj dökümü ve çevirisi"
+    }
+  },
+  "faq": {
+    "title": "Sık sorulan sorular",
+    "q1": "LangFlip hangi uygulamaları destekliyor?",
+    "a1": "WhatsApp Web, Telegram Web, Discord, Instagram direkt mesajları, Facebook Messenger (messenger.com ve facebook.com'daki sohbet pencereleri), mesaj çekmecesi dahil X (Twitter) mesajları ve Microsoft Teams.",
+    "q2": "Ücretsiz mi?",
+    "a2": "Evet, tamamen. Ücretli paket, reklam veya kullanım limiti yok. Beğenirsen projeye gönüllü bağışla destek olabilirsin.",
+    "q3": "Eklenti kendi kendine mesaj gönderebilir mi?",
+    "a3": "Hayır. Yalnızca yazma kutusundaki metni çevirir. Mesaj sadece Enter'a ya da gönder butonuna bastığında gider — eklenti yokmuş gibi.",
+    "q4": "Mesajlarımı okuyor veya saklıyor musunuz?",
+    "a4": "Hayır. Sohbetlerin için bir sunucumuz yok. Metin mümkünse cihazında çevrilir, değilse tarayıcından doğrudan çeviri servisine gönderilir. Önbellekteki çeviriler cihazında kalır.",
+    "q5": "Hangi çeviri motoru kullanılıyor?",
+    "a5": "Varsa Chrome'un yerleşik cihaz içi çevirmeni, sonra MyMemory yedekli Google Translate. Kendi anahtarınla DeepL'e geçebilirsin. Sesli mesajlar kendi anahtarınla OpenAI, Groq veya Gemini ile yazıya dökülür.",
+    "q6": "Telefonumda çalışır mı?",
+    "a6": "LangFlip; Chrome, Edge, Brave ve Firefox için bir masaüstü tarayıcı eklentisidir. Mobil uygulamalar desteklenmiyor.",
+    "q7": "Bir sohbet uygulamasında bir şey bozuk görünüyor. Ne yapabilirim?",
+    "a7": "Sohbet uygulamaları arayüzlerini sık değiştirir. LangFlip mini ekranını aç, yardım (?) ikonuna dokun ve tanı raporunu gönder — mesaj metni, isim veya anahtar içermez — biz de düzeltelim."
+  },
+  "footer": {
+    "tagline": "Kendi dilinde yaz. Onun dilinde gönder.",
+    "made": "Kahveyle ayakta duran bağımsız bir proje ☕",
+    "product": "Ürün",
+    "download": "İndir",
+    "support": "Destek",
+    "trademark": "WhatsApp, Telegram, Discord, Instagram, Messenger, X ve Microsoft Teams ilgili sahiplerinin ticari markalarıdır. LangFlip bu şirketlerle bağlantılı değildir ve onlar tarafından onaylanmamıştır."
+  },
+  "legal": {
+    "updated": "Son güncelleme: 22 Aralık 2026"
+  },
+  "privacy": {
+    "meta": {
+      "title": "Gizlilik Politikası — LangFlip",
+      "description": "LangFlip'in mesajlarını, ayarlarını, API anahtarlarını ve gizliliğini nasıl ele aldığı."
+    },
+    "hero": {
+      "title": "Gizlilik Politikası",
+      "lead": "LangFlip'in verilerinle ne yaptığının ve ne yapmadığının sade bir özeti."
+    },
+    "s1": {
+      "title": "1. Mesajlarını toplamıyor ve saklamıyoruz",
+      "p1": "LangFlip, sohbet mesajlarını, kişilerini veya gezinme geçmişini okuyan, kaydeden ya da saklayan bir sunucu işletmez. Kullanıcı verisi satmayız ve reklam için kullanmayız. Hesap da analitik de yoktur."
+    },
+    "s2": {
+      "title": "2. Cihazında yerel olarak saklananlar",
+      "li1": "Tercihlerin (anadil, arayüz dili, açık uygulamalar ve sohbet başına dil seçimleri) tarayıcında chrome.storage ile saklanır.",
+      "li2": "Girdiğin isteğe bağlı API anahtarları (DeepL, OpenAI, Groq veya Gemini) yalnızca cihazındaki chrome.storage.local alanında tutulur; asla senkronize edilmez veya bize gönderilmez.",
+      "li3": "Destek için tanı raporu gönderirsen rapor yalnızca eleman sayılarını ve sayfa yapısını içerir — asla mesaj metni, kişi adı veya API anahtarı içermez. Raporu göndermeden önce görürsün.",
+      "li4": "Sohbetlerin daha hızlı yüklenmesi için çeviriler tarayıcının yerel veritabanında (IndexedDB) en fazla 30 gün saklanır. Önbelleği ayarlardan istediğin zaman temizleyebilirsin."
+    },
+    "s3": {
+      "title": "3. Üçüncü taraf servisler",
+      "p1": "İçeriği çevirmek veya yazıya dökmek için tarayıcın ilgili metni ya da sesi doğrudan kullandığın servise gönderir:",
+      "li1": "Cihaz içi çeviri: Chrome 138+ sürümünde desteklenen dil çiftleri tarayıcının yerleşik çevirmeniyle çevrilir ve bilgisayarından hiç çıkmaz.",
+      "li2": "Çeviri: aksi hâlde Google Translate (yedek olarak MyMemory) yalnızca çeviri için gereken mesaj metnini alır. Kendi DeepL anahtarını eklersen metin, kendi gizlilik politikası kapsamında DeepL'e gider.",
+      "li3": "Sesli mesajlar (isteğe bağlı): kendi anahtarınla dökümü açarsan oynattığın ses tarayıcından doğrudan OpenAI, Groq veya Google Gemini'ye gönderilir. Instagram ve Messenger'da eklenti bunun için ses dosyasını Meta'nın medya sunucularından çerezlerin olmadan indirir.",
+      "li4": "Bu isteklerin veya sonuçlarının bir kopyası asla bize ulaşmaz.",
+      "li5": "Bağışlar: bağış yapmayı seçersen ödeme tamamen Buy Me a Coffee veya Kreosus tarafından, kendi politikalarına göre işlenir; kart bilgilerini asla görmeyiz."
+    },
+    "s4": {
+      "title": "4. İzinler",
+      "p1": "LangFlip yalnızca desteklenen sohbet uygulamalarının (WhatsApp Web, Telegram Web, Discord, Instagram, Messenger, X ve Microsoft Teams) içinde çeviri göstermek, yukarıdaki çeviri ve döküm servislerine ulaşmak ve ayarlarını kaydetmek için gereken izinleri ister."
+    },
+    "s5": {
+      "title": "5. Kontrol sende",
+      "p1": "Çeviriyi istediğin zaman sohbet bazında, uygulama bazında veya tamamen kapatabilirsin. Eklentiyi kaldırmak yerel olarak saklanan tüm ayarları, anahtarları ve önbellekteki çevirileri siler."
+    },
+    "s6": {
+      "title": "6. Değişiklikler ve iletişim",
+      "p1": "İleride isteğe bağlı çevrim içi özellikler eklersek bu politikayı o özellikler açılmadan önce güncelleriz. Gizlilik soruların için mağaza sayfasındaki destek bağlantısını veya eklentideki tanı e-postası butonunu kullanabilirsin."
+    }
+  },
+  "terms": {
+    "meta": {
+      "title": "Kullanım Koşulları — LangFlip",
+      "description": "LangFlip tarayıcı eklentisi ve web sitesi için kullanım ve bağış koşulları."
+    },
+    "hero": {
+      "title": "Kullanım Koşulları",
+      "lead": "LangFlip tarayıcı eklentisini ve web sitesini kullanmak için açık koşullar."
+    },
+    "s1": {
+      "title": "1. Hizmet",
+      "p1": "LangFlip bağımsız bir tarayıcı eklentisidir — Google, WhatsApp, Telegram, Discord, Meta, X veya Microsoft tarafından yapılmamıştır. Eklentiyi kurarak veya kullanarak bu koşulları kabul etmiş olursun."
+    },
+    "s2": {
+      "title": "2. Eklenti nasıl çalışır",
+      "p1": "LangFlip okuduğun mesajları çevirir ve istersen mesaj kutundaki metni göndermeden önce çevirir. Eklenti kendi kendine asla mesaj göndermez; mesajlar yalnızca Enter'a ya da gönder butonuna bastığında gider."
+    },
+    "s3": {
+      "title": "3. Ücretsiz kullanım",
+      "p1": "LangFlip ücretsizdir. Ücretli paket, abonelik veya uygulama içi satın alma yoktur. Kendi API anahtarınla bağladığın isteğe bağlı üçüncü taraf servisler (DeepL, OpenAI, Groq veya Gemini gibi) o sağlayıcıların koşullarına tabidir ve onlar tarafından ücretlendirilir."
+    },
+    "s4": {
+      "title": "4. Bağışlar",
+      "p1": "Buy Me a Coffee veya Kreosus üzerinden yapılan bağışlar gönüllüdür ve herhangi bir ürün, özellik veya hizmet satın alımı değildir. Ödemeler, makbuzlar ve olası iade talepleri ilgili platform tarafından kendi koşullarına göre yürütülür."
+    },
+    "s5": {
+      "title": "5. Çeviri doğruluğu ve sorumluluk reddi",
+      "p1": "Makine çevirileri hata içerebilir. LangFlip önemli mesajları gözden geçirebilmen için geri çeviri önizlemesi ve tek tıkla geri alma sunar; ancak \"olduğu gibi\" sağlanır ve çeviri hatalarından ya da üçüncü taraf sohbet uygulamalarındaki değişikliklerden kaynaklanan yanlış anlaşılma veya kayıplardan sorumlu değiliz."
+    },
+    "s6": {
+      "title": "6. Kabul edilebilir kullanım",
+      "p1": "LangFlip'i kullandığın mesajlaşma platformlarının koşullarına ve yürürlükteki yasalara uygun şekilde kullanmayı kabul edersin."
+    }
+  }
+}

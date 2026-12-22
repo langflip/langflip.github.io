@@ -1,0 +1,404 @@
+.ct-lang-wrap {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  flex: 0 0 auto;
+  gap: 4px;
+  margin: 0 8px;
+  padding: 2px 6px;
+  border: 1px solid rgba(127, 127, 127, 0.5);
+  border-radius: 12px;
+  color: var(--primary-text, var(--text-normal, #8a8d91));
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.9;
+  z-index: 1;
+}
+
+.ct-lang-wrap.ct-active {
+  border-color: #2aa5ff;
+  color: #2aa5ff;
+  opacity: 1;
+}
+
+.ct-lang-select {
+  max-width: 140px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ct-lang-select option {
+  background: #fff;
+  color: #111;
+}
+
+.ct-picker-sm .ct-lang-wrap,
+.ct-lang-wrap.ct-picker-sm {
+  gap: 2px;
+  padding: 1px 5px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.ct-picker-sm .ct-lang-select,
+.ct-lang-wrap.ct-picker-sm .ct-lang-select {
+  max-width: 104px;
+}
+
+.ct-picker-sm .ct-eye svg,
+.ct-lang-wrap.ct-picker-sm .ct-eye svg {
+  width: 12px;
+  height: 12px;
+}
+
+.ct-picker-lg .ct-lang-wrap,
+.ct-lang-wrap.ct-picker-lg {
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+.ct-picker-lg .ct-lang-select,
+.ct-lang-wrap.ct-picker-lg .ct-lang-select {
+  max-width: 190px;
+}
+
+.ct-picker-lg .ct-eye svg,
+.ct-lang-wrap.ct-picker-lg .ct-eye svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* Own full-width line under a narrow header (e.g. facebook.com docked chat windows). */
+.ct-lang-wrap.ct-block {
+  display: flex;
+  box-sizing: border-box;
+  align-self: stretch;
+  width: auto;
+  margin: 4px 8px 6px;
+}
+
+.ct-lang-wrap.ct-block .ct-lang-select {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: none;
+}
+
+/* Extra room where the host header is tightly packed (facebook.com "New message" draft). */
+.ct-lang-wrap.ct-block.ct-spacious {
+  flex-shrink: 0;
+  margin: 10px 12px 14px;
+  padding: 4px 8px;
+}
+
+.ct-lang-wrap.ct-in-composer {
+  margin: 0 4px;
+}
+
+[data-testid='dm-conversation-header'] > .ct-lang-wrap.ct-block {
+  margin: 2px 16px 8px;
+  pointer-events: auto;
+}
+
+.ct-lang-wrap.ct-in-composer .ct-lang-select {
+  max-width: 96px;
+}
+
+.ct-eye {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 3px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  opacity: 0.8;
+  cursor: pointer;
+}
+
+.ct-eye:hover {
+  opacity: 1;
+}
+
+.ct-lang-wrap.ct-warn {
+  border-color: #f5a524;
+  color: #f5a524;
+  cursor: help;
+}
+
+.ct-warn-icon {
+  font-size: 12px;
+  cursor: help;
+}
+
+.ct-tip {
+  position: fixed;
+  z-index: 2147483647;
+  max-width: 300px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #1f2937;
+  color: #f9fafb;
+  border: 1px solid #f5a524;
+  font-size: 12px;
+  line-height: 1.35;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.12s;
+}
+
+.ct-tip.ct-show {
+  opacity: 1;
+}
+
+.ct-warn-icon[hidden],
+.ct-eye[hidden] {
+  display: none;
+}
+
+.ct-translation.ct-mismatch .ct-translation-label {
+  color: #f5a524;
+  opacity: 0.9;
+}
+
+.ct-translation {
+  display: block;
+  margin-top: 6px;
+  margin-bottom: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(127, 127, 127, 0.55);
+  color: inherit;
+  font-size: 0.95em;
+  line-height: 1.35;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* WhatsApp floats the time over the bubble's last line and reserves room only after its own text. */
+.ct-platform-whatsapp .ct-translation {
+  margin-bottom: 10px;
+}
+
+.ct-translation[hidden] {
+  display: none;
+}
+
+.ct-translation-label {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0.55;
+}
+
+.ct-translation.ct-quote {
+  margin-top: 2px;
+  padding-top: 2px;
+  border-top: none;
+  font-size: 0.88em;
+  opacity: 0.85;
+}
+
+.ct-translation.ct-loading .ct-translation-text {
+  opacity: 0.55;
+  font-style: italic;
+}
+
+.ct-translation.ct-error {
+  color: #e5484d;
+  cursor: pointer;
+}
+
+.ct-translation:not(.ct-loading):not(.ct-error) {
+  cursor: pointer;
+}
+
+.ct-translation.ct-collapsed .ct-translation-text {
+  display: none;
+}
+
+.ct-translation.ct-collapsed .ct-translation-label::after {
+  content: ' · çeviriyi göster';
+}
+
+.ct-hide-translations .ct-translation,
+.ct-hide-translations .ct-voice {
+  display: none !important;
+}
+
+.ct-voice {
+  display: block;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: min(440px, 100%);
+  margin: 6px 0 2px;
+  padding: 8px 10px;
+  border-left: 3px solid #2aa5ff;
+  border-radius: 6px;
+  background: rgba(127, 127, 127, 0.14);
+  color: inherit;
+  font-size: 0.92em;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.message-out .ct-voice,
+.ct-voice.ct-voice-end {
+  margin-left: auto;
+}
+
+.ct-voice-label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 3px;
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+}
+
+.ct-voice-translation {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(127, 127, 127, 0.25);
+}
+
+.ct-voice .ct-muted {
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.ct-voice .ct-error {
+  color: #e5484d;
+}
+
+.ct-preview {
+  position: fixed;
+  z-index: 2147483646;
+  box-sizing: border-box;
+  max-width: calc(100vw - 16px);
+  padding: 8px 12px 10px;
+  border-radius: 10px;
+  background: rgba(28, 30, 33, 0.96);
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+  color: #f1f1f1;
+  font: 13px/1.4 system-ui, sans-serif;
+}
+
+.ct-preview-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.ct-preview-label {
+  flex: 1;
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+.ct-preview-undo,
+.ct-preview-close {
+  padding: 2px 8px;
+  border: none;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  color: inherit;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.ct-preview-undo:hover,
+.ct-preview-close:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.ct-preview-text {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.ct-preview.ct-loading .ct-preview-text {
+  opacity: 0.6;
+  font-style: italic;
+}
+
+.ct-preview.ct-error .ct-preview-label {
+  color: #ff8a8d;
+  opacity: 1;
+}
+
+.ct-send-translate {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  margin: 0 2px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--primary-text, var(--text-normal, #8a8d91));
+  opacity: 0.85;
+  cursor: pointer;
+  transition: opacity 0.15s, background-color 0.15s, color 0.15s;
+}
+
+.ct-send-translate:hover {
+  background: rgba(127, 127, 127, 0.15);
+  opacity: 1;
+}
+
+.ct-send-translate.ct-disabled {
+  opacity: 0.55;
+}
+
+.ct-send-translate.ct-translated,
+.ct-send-translate.ct-auto {
+  color: #2aa5ff;
+  opacity: 1;
+}
+
+.ct-send-translate.ct-busy svg {
+  animation: ct-spin 0.9s linear infinite;
+}
+
+@keyframes ct-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ct-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 90px;
+  z-index: 2147483647;
+  max-width: 420px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: rgba(20, 20, 20, 0.92);
+  color: #fff;
+  font: 13px/1.4 system-ui, sans-serif;
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 10px);
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.ct-toast.ct-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}

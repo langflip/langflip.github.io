@@ -1,0 +1,193 @@
+    <section class="hero">
+      <div class="container hero-split">
+        <div class="hero-copy">
+          <span class="eyebrow">{{home.hero.eyebrow}}</span>
+          <h1>{{home.hero.title}} <span class="grad-text">{{home.hero.titleAccent}}</span></h1>
+          <p class="lead">{{home.hero.lead}}</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="{{@chromeUrl}}">{{cta.addChrome}}</a>
+            <a class="btn btn-ghost" href="{{@firefoxUrl}}">{{cta.addFirefox}}</a>
+          </div>
+          <p class="hero-note">{{home.hero.note}}</p>
+        </div>
+
+        <div class="demo" data-demo aria-label="{{home.demo.label}}">
+          <span class="demo-sticker">{{home.demo.sticker}}</span>
+          <div class="demo-head">
+            <span class="demo-av">LM</span>
+            <span class="demo-name">Lina M.</span>
+            <span class="demo-pill" data-pill>Español</span>
+          </div>
+          <div class="bubble in">
+            <span class="flip" data-in>¿Podemos vernos mañana a las 10?</span>
+            <span class="tr"><small data-pair>ES → EN</small><span data-in-tr></span></span>
+          </div>
+          <div class="bubble out">
+            <span class="flip" data-out>¡Claro, nos vemos a las 10!</span>
+            <span class="tr"><small>↩ {{home.demo.youWrote}}</small><span data-out-tr></span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-label="{{home.platformsLabel}}">
+        <div class="marquee-track">
+          <ul class="chips">
+            <li class="chip"><span class="dot" style="--c:#25d366"></span>WhatsApp Web</li>
+            <li class="chip"><span class="dot" style="--c:#2aabee"></span>Telegram</li>
+            <li class="chip"><span class="dot" style="--c:#5865f2"></span>Discord</li>
+            <li class="chip"><span class="dot" style="--c:#e1306c"></span>Instagram</li>
+            <li class="chip"><span class="dot" style="--c:#0084ff"></span>Messenger</li>
+            <li class="chip"><span class="dot" style="--c:#1d9bf0"></span>X</li>
+            <li class="chip"><span class="dot" style="--c:#5b5fc7"></span>Microsoft Teams</li>
+            <li class="chip"><span class="dot" style="--c:#1877f2"></span>{{home.chips.fbMini}}</li>
+          </ul>
+          <ul class="chips" aria-hidden="true">
+            <li class="chip"><span class="dot" style="--c:#25d366"></span>WhatsApp Web</li>
+            <li class="chip"><span class="dot" style="--c:#2aabee"></span>Telegram</li>
+            <li class="chip"><span class="dot" style="--c:#5865f2"></span>Discord</li>
+            <li class="chip"><span class="dot" style="--c:#e1306c"></span>Instagram</li>
+            <li class="chip"><span class="dot" style="--c:#0084ff"></span>Messenger</li>
+            <li class="chip"><span class="dot" style="--c:#1d9bf0"></span>X</li>
+            <li class="chip"><span class="dot" style="--c:#5b5fc7"></span>Microsoft Teams</li>
+            <li class="chip"><span class="dot" style="--c:#1877f2"></span>{{home.chips.fbMini}}</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-shot-wrap reveal">
+          <span class="float-tag t1">¡Hola! 👋</span>
+          <span class="float-tag t2">Merhaba! 🇹🇷</span>
+          <span class="float-tag t3">こんにちは ✨</span>
+          <img class="hero-shot zoomable" src="{{@shots}}/whatsapp.png" width="1200" height="700" alt="{{shots.whatsapp.alt}}">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">{{home.how.eyebrow}}</span>
+          <h2>{{home.how.title}}</h2>
+        </div>
+        <div class="grid grid-3 steps">
+          <div class="card step reveal"><h3>{{home.how.s1.title}}</h3><p>{{home.how.s1.text}}</p></div>
+          <div class="card step reveal"><h3>{{home.how.s2.title}}</h3><p>{{home.how.s2.text}}</p></div>
+          <div class="card step reveal"><h3>{{home.how.s3.title}}</h3><p>{{home.how.s3.text}}</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">{{home.features.eyebrow}}</span>
+          <h2>{{home.features.title}}</h2>
+          <p class="muted">{{home.features.lead}}</p>
+        </div>
+        <div class="grid grid-4">
+          <div class="card reveal"><span class="icon-badge" style="--c:#ff7a2f">🌐</span><h3>{{feat.perChat.title}}</h3><p>{{feat.perChat.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#0ea5e9">💬</span><h3>{{feat.incoming.title}}</h3><p>{{feat.incoming.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#8b5cf6">✍️</span><h3>{{feat.outgoing.title}}</h3><p>{{feat.outgoing.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#16a34a">🔁</span><h3>{{feat.back.title}}</h3><p>{{feat.back.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#ec4899">🎙️</span><h3>{{feat.voice.title}}</h3><p>{{feat.voice.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#f59e0b">❝</span><h3>{{feat.quotes.title}}</h3><p>{{feat.quotes.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#5b5fc7">⚙️</span><h3>{{feat.engines.title}}</h3><p>{{feat.engines.short}}</p></div>
+          <div class="card reveal"><span class="icon-badge" style="--c:#ff3b6b">🪟</span><h3>{{feat.mini.title}}</h3><p>{{feat.mini.short}}</p></div>
+        </div>
+        <p style="text-align:center;margin-top:36px"><a class="btn btn-ghost" href="features.html">{{cta.allFeatures}} →</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="feature-row reveal">
+          <div>
+            <span class="eyebrow">{{home.teams.eyebrow}}</span>
+            <h2>{{home.teams.title}}</h2>
+            <p class="muted">{{home.teams.text}}</p>
+            <ul class="check-list">
+              <li>{{home.teams.li1}}</li>
+              <li>{{home.teams.li2}}</li>
+              <li>{{home.teams.li3}}</li>
+            </ul>
+          </div>
+          <div class="feature-media"><img class="zoomable" src="{{@shots}}/teams.png" width="1200" height="700" alt="{{shots.teams.alt}}" loading="lazy"></div>
+        </div>
+        <div class="feature-row reveal">
+          <div>
+            <span class="eyebrow">{{home.mini.eyebrow}}</span>
+            <h2>{{home.mini.title}}</h2>
+            <p class="muted">{{home.mini.text}}</p>
+            <ul class="check-list">
+              <li>{{home.mini.li1}}</li>
+              <li>{{home.mini.li2}}</li>
+              <li>{{home.mini.li3}}</li>
+            </ul>
+          </div>
+          <div class="feature-media"><img class="zoomable" src="{{@shots}}/facebook-mini.png" width="1200" height="700" alt="{{shots.facebookMini.alt}}" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="band reveal">
+          <span class="eyebrow">{{home.privacy.eyebrow}}</span>
+          <h2>{{home.privacy.title}}</h2>
+          <p>{{home.privacy.lead}}</p>
+          <div class="grid grid-3">
+            <div class="card"><h3>📱 {{home.privacy.c1.title}}</h3><p>{{home.privacy.c1.text}}</p></div>
+            <div class="card"><h3>🔑 {{home.privacy.c2.title}}</h3><p>{{home.privacy.c2.text}}</p></div>
+            <div class="card"><h3>✋ {{home.privacy.c3.title}}</h3><p>{{home.privacy.c3.text}}</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="container">
+        <div class="band band-warm band-split reveal">
+          <div>
+            <span class="coffee" aria-hidden="true">☕</span>
+            <h2>{{home.support.title}}</h2>
+            <p>{{home.support.text}}</p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-bmc" href="{{@bmcUrl}}" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+            <a class="btn btn-dark" href="{{@kreosusUrl}}" target="_blank" rel="noopener">💛 Kreosus</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">{{nav.faq}}</span>
+          <h2>{{faq.title}}</h2>
+        </div>
+        <div class="faq reveal">
+          <details><summary>{{faq.q1}}</summary><p>{{faq.a1}}</p></details>
+          <details><summary>{{faq.q2}}</summary><p>{{faq.a2}}</p></details>
+          <details><summary>{{faq.q3}}</summary><p>{{faq.a3}}</p></details>
+          <details><summary>{{faq.q4}}</summary><p>{{faq.a4}}</p></details>
+          <details><summary>{{faq.q5}}</summary><p>{{faq.a5}}</p></details>
+          <details><summary>{{faq.q6}}</summary><p>{{faq.a6}}</p></details>
+          <details><summary>{{faq.q7}}</summary><p>{{faq.a7}}</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container reveal">
+        <img class="cta-logo" src="{{@root}}assets/img/logo.png" width="72" height="72" alt="">
+        <h2>{{cta.title}}</h2>
+        <p class="muted">{{cta.text}}</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{{@chromeUrl}}">{{cta.addChrome}}</a>
+          <a class="btn btn-ghost" href="{{@edgeUrl}}">{{cta.addEdge}}</a>
+          <a class="btn btn-ghost" href="{{@firefoxUrl}}">{{cta.addFirefox}}</a>
+        </div>
+      </div>
+    </section>

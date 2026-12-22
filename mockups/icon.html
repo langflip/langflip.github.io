@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    html, body { margin: 0; background: transparent; overflow: hidden; }
+    img { display: block; }
+  </style>
+</head>
+<body>
+  <script>
+    // Chrome Web Store icon: 128x128 with 96x96 artwork and 16px transparent padding; smaller sizes use the full canvas.
+    const size = Number(new URLSearchParams(location.search).get('size')) || 128;
+    const pad = size === 128 ? 16 : 0;
+    document.body.innerHTML = `<img src="../src/assets/img/logo-512.png" width="${size - pad * 2}" height="${size - pad * 2}" style="margin:${pad}px" alt="">`;
+  </script>
+</body>
+</html>
