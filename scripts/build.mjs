@@ -170,6 +170,7 @@ ${origin ? `<meta property="og:url" content="${origin}/">` : ''}
 <meta property="og:image:width" content="512">
 <meta property="og:image:height" content="512">
 <meta name="twitter:card" content="summary">
+<meta name="google-site-verification" content="fxqmq6no_zUE_YBaUao3b7uMnvZoxMDgtK3qo2Wm4HA">
 <meta name="twitter:title" content="${rootTitle}">
 <meta name="twitter:description" content="${rootDesc}">
 <meta name="twitter:image" content="${rootOg}">
