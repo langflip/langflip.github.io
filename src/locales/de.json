@@ -2,7 +2,7 @@
   "index": {
     "meta": {
       "title": "LangFlip — Schreib in deiner Sprache, sende in ihrer",
-      "description": "Kostenlose Echtzeit-Übersetzung in WhatsApp Web, Telegram, Discord, Instagram, Messenger, X und Microsoft Teams. 100+ Sprachen, Sprachnachrichten, Rückübersetzung — ohne Copy-and-paste."
+      "description": "Kostenlose Echtzeit-Übersetzung in WhatsApp Web, Telegram, Discord, Instagram, Messenger, X und Microsoft Teams. 100+ Sprachen, Sprachnachricht-zu-Text-Übersetzung, Rückübersetzung — ohne Copy-and-paste."
     }
   },
   "features": {
@@ -91,7 +91,7 @@
       "text": "Die Sprache des Gegenübers wird automatisch erkannt — mit Hinweis, wenn eine andere auftaucht."
     },
     "f5": {
-      "title": "Sprachnachrichten als Text",
+      "title": "Sprachnachricht zu Text übersetzen",
       "text": "Sprachnachrichten lesen statt hören, übersetzt — mit deinem eigenen OpenAI-, Groq- oder Gemini-Schlüssel."
     },
     "f6": {
@@ -263,7 +263,7 @@
       "li3": "Missverständnisse abfangen, bevor sie entstehen"
     },
     "voice": {
-      "title": "Sprachnachrichten als Text",
+      "title": "Sprachnachricht zu Text übersetzen",
       "short": "Verwandle Sprachnachrichten in Text und lies sie in deiner Sprache.",
       "long": "Spiel eine Sprachnachricht ab und erhalte ein Transkript mit Übersetzung darunter. Funktioniert in WhatsApp Web, Telegram, Instagram und X mit deinem eigenen OpenAI-, Groq- oder Gemini-Schlüssel.",
       "li1": "Transkript + Übersetzung unter der Sprachnachricht",
@@ -271,7 +271,7 @@
       "li3": "Groq und Gemini haben kostenlose Kontingente"
     },
     "quotes": {
-      "title": "Zitate & Beschriftungen",
+      "title": "Zitate & Medien-Untertitel übersetzt",
       "short": "Zitierte Antworten sowie Foto- und Videobeschriftungen werden ebenfalls übersetzt."
     },
     "engines": {

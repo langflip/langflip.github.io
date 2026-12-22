@@ -2,7 +2,7 @@
   "index": {
     "meta": {
       "title": "LangFlip — Type in your language, send in theirs",
-      "description": "Free real-time translation inside WhatsApp Web, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams. 100+ languages, voice notes, back-translation preview — no copy-paste."
+      "description": "Free real-time translation inside WhatsApp Web, Telegram, Discord, Instagram, Messenger, X and Microsoft Teams. 100+ languages, voice-to-text translation, back-translation preview — no copy-paste."
     }
   },
   "features": {
@@ -91,7 +91,7 @@
       "text": "The other person's language is detected automatically, with a heads-up when a message arrives in another one."
     },
     "f5": {
-      "title": "Voice messages, transcribed",
+      "title": "Voice-to-text translation",
       "text": "Read voice notes instead of listening, translated, with your own OpenAI, Groq or Gemini key."
     },
     "f6": {
@@ -263,7 +263,7 @@
       "li3": "Catch misunderstandings before they happen"
     },
     "voice": {
-      "title": "Voice notes, transcribed",
+      "title": "Voice-to-text translation",
       "short": "Turn voice messages into text and read them in your language.",
       "long": "Play a voice message and get a written transcript with a translation underneath. Works on WhatsApp Web, Telegram, Instagram and X with your own OpenAI, Groq or Gemini key.",
       "li1": "Transcript + translation under the voice note",
@@ -271,7 +271,7 @@
       "li3": "Groq and Gemini have free tiers"
     },
     "quotes": {
-      "title": "Quotes & captions",
+      "title": "Quotes & media captions translated",
       "short": "Quoted replies and photo or video captions are translated as well."
     },
     "engines": {

@@ -2,7 +2,7 @@
   "index": {
     "meta": {
       "title": "LangFlip — Kendi dilinde yaz, onun dilinde gönder",
-      "description": "WhatsApp Web, Telegram, Discord, Instagram, Messenger, X ve Microsoft Teams içinde ücretsiz anlık çeviri. 100+ dil, sesli mesaj, geri çeviri önizlemesi — kopyala-yapıştır yok."
+      "description": "WhatsApp Web, Telegram, Discord, Instagram, Messenger, X ve Microsoft Teams içinde ücretsiz anlık çeviri. 100+ dil, sesli mesajdan yazılı çeviri, geri çeviri önizlemesi — kopyala-yapıştır yok."
     }
   },
   "features": {
@@ -91,7 +91,7 @@
       "text": "Karşı tarafın dili otomatik algılanır; başka dilde mesaj gelirse seni uyarır."
     },
     "f5": {
-      "title": "Sesli mesajlar yazıya dökülür",
+      "title": "Sesli mesajdan yazılı çeviri",
       "text": "Kendi OpenAI, Groq veya Gemini anahtarınla dinlemeden oku, kendi dilinde anla."
     },
     "f6": {
@@ -263,7 +263,7 @@
       "li3": "Yanlış anlaşılmaları baştan yakala"
     },
     "voice": {
-      "title": "Sesli mesajlar yazıya dökülür",
+      "title": "Sesli mesajdan yazılı çeviri",
       "short": "Sesli mesajları metne çevir ve kendi dilinde oku.",
       "long": "Sesli mesajı oynat; altında yazılı dökümü ve çevirisi çıksın. Kendi OpenAI, Groq veya Gemini anahtarınla WhatsApp Web, Telegram, Instagram ve X'te çalışır.",
       "li1": "Sesli mesajın altında döküm + çeviri",
@@ -271,7 +271,7 @@
       "li3": "Groq ve Gemini'nin ücretsiz katmanı var"
     },
     "quotes": {
-      "title": "Alıntılar ve açıklamalar",
+      "title": "Alıntı ve medya açıklaması çevirisi",
       "short": "Alıntılı yanıtlar ile fotoğraf ve video açıklamaları da çevrilir."
     },
     "engines": {

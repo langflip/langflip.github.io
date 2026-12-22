@@ -2,7 +2,7 @@
   "index": {
     "meta": {
       "title": "LangFlip — Écrivez dans votre langue, envoyez dans la leur",
-      "description": "Traduction gratuite en temps réel dans WhatsApp Web, Telegram, Discord, Instagram, Messenger, X et Microsoft Teams. Plus de 100 langues, messages vocaux, rétrotraduction — sans copier-coller."
+      "description": "Traduction gratuite en temps réel dans WhatsApp Web, Telegram, Discord, Instagram, Messenger, X et Microsoft Teams. Plus de 100 langues, traduction vocal vers texte, rétrotraduction — sans copier-coller."
     }
   },
   "features": {
@@ -91,7 +91,7 @@
       "text": "La langue de votre interlocuteur est détectée automatiquement, avec une alerte si une autre apparaît."
     },
     "f5": {
-      "title": "Messages vocaux transcrits",
+      "title": "Traduction vocal vers texte",
       "text": "Lisez les vocaux au lieu de les écouter, traduits, avec votre propre clé OpenAI, Groq ou Gemini."
     },
     "f6": {
@@ -263,7 +263,7 @@
       "li3": "Évitez les malentendus avant qu'ils n'arrivent"
     },
     "voice": {
-      "title": "Messages vocaux transcrits",
+      "title": "Traduction vocal vers texte",
       "short": "Transformez les messages vocaux en texte et lisez-les dans votre langue.",
       "long": "Lancez un message vocal et obtenez une transcription avec sa traduction en dessous. Fonctionne sur WhatsApp Web, Telegram, Instagram et X avec votre propre clé OpenAI, Groq ou Gemini.",
       "li1": "Transcription + traduction sous le message vocal",
@@ -271,7 +271,7 @@
       "li3": "Groq et Gemini proposent des offres gratuites"
     },
     "quotes": {
-      "title": "Citations et légendes",
+      "title": "Citations et légendes traduites",
       "short": "Les réponses citées et les légendes de photos ou vidéos sont aussi traduites."
     },
     "engines": {
