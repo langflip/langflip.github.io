@@ -34,6 +34,17 @@
   }
 
   // Hero demo: the contact's message and your reply flip through languages; the translation stays in the page language.
+  const track = document.querySelector('.marquee-track');
+  if (track) {
+    // Keep at least two full viewport widths per half so ultrawide screens never see a gap.
+    const items = [...track.children];
+    for (const el of items) {
+      const clone = el.cloneNode(true);
+      clone.setAttribute('aria-hidden', 'true');
+      track.append(clone);
+    }
+  }
+
   const demo = document.querySelector('[data-demo]');
   if (demo) {
     const PHRASES = {
