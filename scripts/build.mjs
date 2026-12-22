@@ -59,9 +59,7 @@ for (const { code, dir = 'ltr' } of site.languages) {
     const relRoot = isIndex ? '../' : '../../';
     const langRoot = isIndex ? '' : '../';
     const canonicalUrl = pageUrl(code, page);
-    const ogImage = origin
-      ? `${origin}/assets/screenshots/${shotLang}/whatsapp.png`
-      : `${relRoot}assets/screenshots/${shotLang}/whatsapp.png`;
+    const ogImage = origin ? `${origin}/assets/img/logo-512.png` : `${relRoot}assets/img/logo-512.png`;
     const faqLd = (prefix, count) => {
       const mainEntity = [];
       for (let i = 1; i <= count; i++) {
@@ -151,7 +149,7 @@ for (const { code, dir = 'ltr' } of site.languages) {
 }
 
 const codes = site.languages.map((l) => l.code);
-const rootOg = origin ? `${origin}/assets/screenshots/${site.defaultLang}/whatsapp.png` : `assets/screenshots/${site.defaultLang}/whatsapp.png`;
+const rootOg = origin ? `${origin}/assets/img/logo-512.png` : `assets/img/logo-512.png`;
 const rootTitle = escape(fallback['index.meta.title'] || 'LangFlip');
 const rootDesc = escape(fallback['index.meta.description'] || '');
 writeFileSync(
@@ -169,9 +167,9 @@ writeFileSync(
 <meta property="og:site_name" content="LangFlip">
 ${origin ? `<meta property="og:url" content="${origin}/">` : ''}
 <meta property="og:image" content="${rootOg}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="700">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="${rootTitle}">
 <meta name="twitter:description" content="${rootDesc}">
 <meta name="twitter:image" content="${rootOg}">
